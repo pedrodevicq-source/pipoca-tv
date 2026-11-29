@@ -1,22 +1,22 @@
 {
   "applicationId": "com.pedrovicq.cinema",
-  "versionCode": 43,
-  "versionName": "1.7.3",
-  "notes": "Navegação mais leve, abertura sem travar e troca de fonte mais esperta.",
+  "versionCode": 44,
+  "versionName": "1.7.4",
+  "notes": "Cartazes com novo acabamento e o celular comandando a TV.",
   "assets": {
     "armeabi-v7a": {
-      "bytes": 65486504,
-      "sha256": "0a180b9c6d2b93c21f2475665b43ef92ff625d197b771d12cb0b633be3ae0c77",
+      "bytes": 65527916,
+      "sha256": "f09afd25473e59627e60df609c7ca8f94a5b343e782527499f822aed782a8808",
       "parts": [
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.3/Pipoca-1.7.3.apk.001",
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.4/Pipoca-1.7.4.apk.001",
           "bytes": 47185920,
-          "sha256": "b118965f4137145620c8e759792761fa686c4614504d2e03a08299a08dc90750"
+          "sha256": "ec31585e1027dbddb4d4afc55ea8a7e0c7f240075172c8fd1594946b7b058538"
         },
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.3/Pipoca-1.7.3.apk.002",
-          "bytes": 18300584,
-          "sha256": "6d3995b8c2a267dafa03228bcd12efd2dabd9b1b87e49d6f82c00512dd07d03c"
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.4/Pipoca-1.7.4.apk.002",
+          "bytes": 18341996,
+          "sha256": "acb633910d3d90399a51ffe37787c6507ccffe14bc3119c22ebe171954460d59"
         }
       ]
     }
