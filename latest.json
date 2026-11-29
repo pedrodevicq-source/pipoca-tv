@@ -1,22 +1,22 @@
 {
   "applicationId": "com.pedrovicq.cinema",
-  "versionCode": 46,
-  "versionName": "1.7.6",
-  "notes": "Halo na cor do filme, legenda em português do Brasil e início mais rápido.",
+  "versionCode": 47,
+  "versionName": "1.7.7",
+  "notes": "Halo dourado com fio, rolagem suave e Em cartaz mais leve.",
   "assets": {
     "armeabi-v7a": {
-      "bytes": 65528584,
-      "sha256": "ecc3d2e65edd082317be711538e75976a503f84fbbb54baff48dd91b3fd006cb",
+      "bytes": 65531024,
+      "sha256": "f73460fe4c939a8ac24bd71f2f21e162703e5ad1a75f05b69b5f6d7590222e15",
       "parts": [
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.6/Pipoca-1.7.6.apk.001",
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.7/Pipoca-1.7.7.apk.001",
           "bytes": 47185920,
-          "sha256": "f7db8b8270c8f7358e28676e481e9eef7f4439b8467c8b82568036bc0b51064a"
+          "sha256": "2335581a80b1a516d03fa4270886db3c378daf60cf2c93b90443b516e3dbbbb9"
         },
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.6/Pipoca-1.7.6.apk.002",
-          "bytes": 18342664,
-          "sha256": "ff1b8d33092376f8f5961b6661c29c93dea830d112dabe19e40035e788323a84"
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.7/Pipoca-1.7.7.apk.002",
+          "bytes": 18345104,
+          "sha256": "1f8f0e06f4c78663a01d0c22a473428ad875228f666c371712d602d0e56f9982"
         }
       ]
     }
