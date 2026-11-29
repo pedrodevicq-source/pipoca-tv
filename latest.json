@@ -1,22 +1,22 @@
 {
   "applicationId": "com.pedrovicq.cinema",
-  "versionCode": 44,
-  "versionName": "1.7.4",
-  "notes": "Cartazes com novo acabamento e o celular comandando a TV.",
+  "versionCode": 46,
+  "versionName": "1.7.6",
+  "notes": "Halo na cor do filme, legenda em português do Brasil e início mais rápido.",
   "assets": {
     "armeabi-v7a": {
-      "bytes": 65527916,
-      "sha256": "f09afd25473e59627e60df609c7ca8f94a5b343e782527499f822aed782a8808",
+      "bytes": 65528584,
+      "sha256": "ecc3d2e65edd082317be711538e75976a503f84fbbb54baff48dd91b3fd006cb",
       "parts": [
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.4/Pipoca-1.7.4.apk.001",
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.6/Pipoca-1.7.6.apk.001",
           "bytes": 47185920,
-          "sha256": "ec31585e1027dbddb4d4afc55ea8a7e0c7f240075172c8fd1594946b7b058538"
+          "sha256": "f7db8b8270c8f7358e28676e481e9eef7f4439b8467c8b82568036bc0b51064a"
         },
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.4/Pipoca-1.7.4.apk.002",
-          "bytes": 18341996,
-          "sha256": "acb633910d3d90399a51ffe37787c6507ccffe14bc3119c22ebe171954460d59"
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.6/Pipoca-1.7.6.apk.002",
+          "bytes": 18342664,
+          "sha256": "ff1b8d33092376f8f5961b6661c29c93dea830d112dabe19e40035e788323a84"
         }
       ]
     }
