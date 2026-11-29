@@ -1,22 +1,22 @@
 {
   "applicationId": "com.pedrovicq.cinema",
-  "versionCode": 42,
-  "versionName": "1.7.2",
-  "notes": "Telas com o mesmo acabamento, Entre amigos em português, legenda fora do caminho do menu e atualização baixada em partes.",
+  "versionCode": 43,
+  "versionName": "1.7.3",
+  "notes": "Navegação mais leve, abertura sem travar e troca de fonte mais esperta.",
   "assets": {
     "armeabi-v7a": {
-      "bytes": 65545789,
-      "sha256": "5202c21cb896b73e5f29cddfb21d84f3bc7356dde5633448cbe05d599e386d9a",
+      "bytes": 65486504,
+      "sha256": "0a180b9c6d2b93c21f2475665b43ef92ff625d197b771d12cb0b633be3ae0c77",
       "parts": [
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.2/Pipoca-1.7.2.apk.001",
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.3/Pipoca-1.7.3.apk.001",
           "bytes": 47185920,
-          "sha256": "c6f07955e8f2659fca5e520f5002fb83698a798c2ccfed89d1158f9ccb82a08c"
+          "sha256": "b118965f4137145620c8e759792761fa686c4614504d2e03a08299a08dc90750"
         },
         {
-          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.2/Pipoca-1.7.2.apk.002",
-          "bytes": 18359869,
-          "sha256": "9d66618e88836438ac3d67f82f8ae21d5d9790740acd6d7bdc993ad034aa0132"
+          "url": "https://github.com/pedrodevicq-source/pipoca-tv/releases/download/v1.7.3/Pipoca-1.7.3.apk.002",
+          "bytes": 18300584,
+          "sha256": "6d3995b8c2a267dafa03228bcd12efd2dabd9b1b87e49d6f82c00512dd07d03c"
         }
       ]
     }
